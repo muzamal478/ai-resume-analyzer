@@ -1,6 +1,6 @@
 # AI Resume Analyzer 🚀
 
-![AI Resume Analyzer Screenshot](/screenshots/AI-Resume-Analyzer.png)
+![AI Resume Analyzer Screenshot](./screenshots/AI-Resume-Analyzer.png)
 
 **AI Resume Analyzer** is a modern web application that uses AI to analyze resumes in real-time. It provides detailed insights about **skills match, experience fit, ATS compatibility, and resume feedback**, helping job seekers optimize their resumes for recruiters and hiring systems.
 
@@ -29,12 +29,6 @@
 
 ---
 
-## **Demo** 💻
-You can see a live demo of the project here:  
-[Live Demo Link](#) *(replace with actual deployment URL)*
-
----
-
 ## **Tech Stack** 🛠️
 - **Frontend:** Next.js 16, React, TailwindCSS, TypeScript
 - **Backend:** Node.js, API Routes
@@ -52,7 +46,9 @@ git clone https://github.com/muzamal478/ai-resume-analyzer.git
 
 ## Navigate to the project folder:
 
+```bash
 cd ai-resume-analyzer
+```
 
 1. Install dependencies:
 ```bash
@@ -77,10 +73,11 @@ npm run dev
 ---
 
 ## Screenshots 📸
-Home / Hero Section:
-Upload & Analysis Section:
-Result Section:
-Contact & Footer Section:
+
+- Home / Hero Section:
+- Upload & Analysis Section:
+- Result Section:
+- Contact & Footer Section:
 
 ---
 
@@ -102,5 +99,5 @@ Contributions are welcome!
 This project is licensed under the MIT License.
 
 ## Connect with Me 🌐
-LinkedIn: https://www.linkedin.com/in/muzamilasgharofficial
-GitHub: https://github.com/muzamal478
+- LinkedIn: https://www.linkedin.com/in/muzamilasgharofficial
+- GitHub: https://github.com/muzamal478
